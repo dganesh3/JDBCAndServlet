@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;Rough_proj/bin/org/jsp/rough/Rough_example.class&apos;" deleteContents="false" description="Delete resource &apos;Rough_proj/bin/org/jsp/rough/Rough_example.class&apos;" element1="/Rough_proj/bin/org/jsp/rough/Rough_example.class" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1741435043394"/>
+</session>

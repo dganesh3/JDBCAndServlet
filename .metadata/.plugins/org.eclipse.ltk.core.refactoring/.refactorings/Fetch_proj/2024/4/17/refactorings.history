@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Fetch_proj/src/org/jsp/fetchApp/FetchDemo.java&apos; to &apos;FetchDemo1.java&apos;" description="Rename resource &apos;FetchDemo.java&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/org/jsp/fetchApp/FetchDemo.java" name="FetchDemo1.java" stamp="1714139126900" updateReferences="true"/>
+</session>
